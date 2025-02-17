@@ -17,3 +17,7 @@ adb install -r build\app\outputs\flutter-apk\app-release.apk
 flutter build windows
 ```
 Compiled app is in `build\windows\x64\runner\Release\saber.exe`
+
+# debug Windows
+
+[https://docs.flutter.dev/platform-integration/windows/building](https://docs.flutter.dev/platform-integration/windows/building)
