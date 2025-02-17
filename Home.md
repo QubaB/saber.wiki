@@ -5,15 +5,15 @@ Thanks to [@Edgiest05](https://github.com/Edgiest05) (sort notes) and [@JonaFlei
 QBSaber-main branch is my main branch.
 
 # compile Android
-'''
+```
 flutter clean
 flutter pub get
 flutter build apk
 adb install -r build\app\outputs\flutter-apk\app-release.apk
-'''
+```
 
 # compile Windows
-'''
+```
 flutter build windows
-'''
-Compiled app is in 'build\windows\x64\runner\Release\saber.exe'
+```
+Compiled app is in `build\windows\x64\runner\Release\saber.exe`
