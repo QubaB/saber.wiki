@@ -18,6 +18,7 @@ flutter build windows
 ```
 Compiled app is in `build\windows\x64\runner\Release\saber.exe`
 
+
 # debug Windows
 
-[https://docs.flutter.dev/platform-integration/windows/building](https://docs.flutter.dev/platform-integration/windows/building)
+In Android studio simply choose Windows platform.
