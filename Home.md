@@ -1,8 +1,8 @@
 My personal version of Saber, it includes changes not accepted in main version which I want. Thanks to [@adil192](https://github.com/adil192) for excelent software.
 
-# My additional features
-* take photo
-* crop image
+## My additional features
+* take a photo
+* crop images
 * move selection between pages
 * smaller toolbar icons
 * Eraser button fix for my Samsung tablet
@@ -12,7 +12,9 @@ My personal version of Saber, it includes changes not accepted in main version w
 
 **QBSaber-main** branch is my main branch.
 
-# compile Android
+# Compile
+
+## compile for Android
 ```
 flutter clean
 flutter pub get
@@ -20,7 +22,7 @@ flutter build apk
 adb install -r build\app\outputs\flutter-apk\app-release.apk
 ```
 
-# compile Windows
+## compile for Windows
 ```
 flutter build windows
 ```
