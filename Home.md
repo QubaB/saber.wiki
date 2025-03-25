@@ -1,6 +1,14 @@
 My personal version of Saber, it includes changes not accepted in main version which I want. Thanks to [@adil192](https://github.com/adil192) for excelent software.
 
-Thanks to [@Edgiest05](https://github.com/Edgiest05) (sort notes) and [@JonaFleischmann](https://github.com/JonaFleischmann) (search for notes) for their code which I used.
+# My additional features
+* take photo
+* crop image
+* move selection between pages
+* smaller toolbar icons
+* Eraser button fix for my Samsung tablet
+* fixed storing Nextcloud credentials on Windows
+* Sort notes - thanks to code of [@Edgiest05](https://github.com/Edgiest05) 
+* Search for notes - thanks to code of [@JonaFleischmann](https://github.com/JonaFleischmann)
 
 **QBSaber-main** branch is my main branch.
 
