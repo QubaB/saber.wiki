@@ -5,10 +5,10 @@ My personal version of Saber, it includes changes not accepted in main version w
 * crop images
 * move selection between pages
 * smaller toolbar icons
-* Eraser button fix for my Samsung tablet
+* eraser button fix for my Samsung tablet
 * fixed storing Nextcloud credentials on Windows
-* Sort notes - thanks to code of [@Edgiest05](https://github.com/Edgiest05) 
-* Search for notes - thanks to code of [@JonaFleischmann](https://github.com/JonaFleischmann)
+* sort notes - thanks to code of [@Edgiest05](https://github.com/Edgiest05) 
+* search for notes - thanks to code of [@JonaFleischmann](https://github.com/JonaFleischmann)
 
 **QBSaber-main** branch is my main branch.
 
