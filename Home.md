@@ -7,7 +7,7 @@ My personal version of Saber, it includes changes not accepted in main version w
 * smaller toolbar icons
 * eraser button fix for my Samsung tablet
 * fixed storing Nextcloud credentials on Windows
-* possibility to not encrypt files stored on Nextcloud (if you have your personal nextcloud server) - this can avoid problem with too long filenames of synchronized notes
+* possibility to synchronize not encrypted files to Nextcloud (if you have your personal nextcloud server) - this can avoid problem with too long filenames of synchronized notes (encryption of filename can create too long filenames)
 * view on last 10 files synchronized to/from Nextcloud
 * sort notes - thanks to code of [@Edgiest05](https://github.com/Edgiest05) 
 * search for notes - thanks to code of [@JonaFleischmann](https://github.com/JonaFleischmann)
