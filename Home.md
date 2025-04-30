@@ -1,8 +1,7 @@
 My personal version of Saber, it includes changes not accepted in main version which I want. Thanks to [@adil192](https://github.com/adil192) for excelent software.
 
 ## My additional features
-* tooltips are displayed after 1.5 sec
-* new note has name containing only date. Not text "Unnamed ..."
+
 * take a photo
 * crop images
 * move selection between pages
@@ -13,6 +12,8 @@ My personal version of Saber, it includes changes not accepted in main version w
 * view on last 10 files synchronized to/from Nextcloud
 * sort notes - thanks to code of [@Edgiest05](https://github.com/Edgiest05) 
 * search for notes - thanks to code of [@JonaFleischmann](https://github.com/JonaFleischmann)
+* tooltips are displayed after 1.5 sec
+* new note has name containing only date. Not text "Unnamed ..."  easier to rename note.
 
 **QBSaber-main** branch is my main branch.
 
