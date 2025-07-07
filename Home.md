@@ -1,7 +1,7 @@
 My personal version of Saber, it includes changes not accepted in main version which I want. Thanks to [@adil192](https://github.com/adil192) for excelent software.
 
 ## My additional features
-
+* insert vertical space in page (and resize page if needed), resize page width
 * take a photo
 * crop images
 * move selection between pages
