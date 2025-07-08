@@ -37,3 +37,6 @@ Compiled app is in `build\windows\x64\runner\Release\saber.exe`
 # debug Windows
 
 In Android studio simply choose Windows platform.
+
+## If some files are not visible
+Be sure that Saber has rights to see all files in Android Settings
