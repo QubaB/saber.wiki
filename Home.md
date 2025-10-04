@@ -15,7 +15,7 @@ My personal version of Saber, it includes changes not accepted in main version w
 * tooltips are displayed after 1.5 sec
 * new note has name containing only date. Not text "Unnamed ..."  easier to rename note.
 
-**QBSaber-main-NEW** branch is my main branch.
+**[QBSaber-main-with-Stows-merged-Edgies](https://github.com/QubaB/saber/tree/QBSaber-main-with-Stows-merged-Edgies)** branch is my main branch.
 
 # Compile
 
